@@ -1,4 +1,10 @@
-// TODO (Task 5c): add this page's own metadata.
+// TODO (Task 5c): add this page's own metadat
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Sunrise Bakery",
+  description: "Welcome to my Bakery. Have a good experience.",
+};
 
 export default function AboutPage() {
   return (
